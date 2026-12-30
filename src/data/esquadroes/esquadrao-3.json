@@ -1,0 +1,41 @@
+{
+  "id": "esquadrao-3",
+  "nome": "Esquadrão 3",
+  "descricao": "Autômatos ancestrais e unidades de suporte energético.",
+  "produtos": [
+    {
+      "id": "esq3-lorde-dinastico",
+      "nome": "Lorde Dinástico",
+      "tipo": "unitaria",
+      "quantidadeMinis": 1,
+      "tamanho": "40mm",
+      "precoBase": 30,
+      "estoque": 6,
+      "descricao": "Guerreiro imortal com foice energética e orbe da ressurreição.",
+      "imagem": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800"
+    },
+    {
+      "id": "esq3-sentinela-arcano",
+      "nome": "Sentinela Arcano",
+      "tipo": "unitaria",
+      "quantidadeMinis": 1,
+      "tamanho": "32mm",
+      "precoBase": 30,
+      "estoque": 11,
+      "descricao": "Unidade de reconhecimento com rifle gauss em resina cinza de alta precisão.",
+      "imagem": "https://images.unsplash.com/photo-1614850523459-c2f4c699c52e?w=800"
+    },
+    {
+      "id": "esq3-falange-imortal",
+      "nome": "Falange Imortal (3 Minis)",
+      "tipo": "conjunto",
+      "quantidadeMinis": 3,
+      "tamanho": "32mm",
+      "precoBase": 85,
+      "estoque": 3,
+      "descricao": "Conjunto de 3 sentinelas de elite com escudos de fase e lanças.",
+      "imagem": "https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?w=800"
+    }
+  ]
+}
+

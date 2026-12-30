@@ -1,0 +1,41 @@
+{
+  "id": "esquadrao-1",
+  "nome": "Esquadrão 1",
+  "descricao": "Unidades de vanguarda e infantaria de assalto.",
+  "produtos": [
+    {
+      "id": "esq1-soldado-vanguarda",
+      "nome": "Soldado de Vanguarda",
+      "tipo": "unitaria",
+      "quantidadeMinis": 1,
+      "tamanho": "32mm",
+      "precoBase": 30,
+      "estoque": 12,
+      "descricao": "Miniatura unitária em resina de alta definição com base texturizada de 32mm.",
+      "imagem": "https://images.unsplash.com/photo-1608889175123-8ee362201f81?w=800"
+    },
+    {
+      "id": "esq1-sargento-assalto",
+      "nome": "Sargento de Assalto",
+      "tipo": "unitaria",
+      "quantidadeMinis": 1,
+      "tamanho": "32mm",
+      "precoBase": 30,
+      "estoque": 7,
+      "descricao": "Líder de campo com espada energética e pistola de plasma, escala 32mm.",
+      "imagem": "https://images.unsplash.com/photo-1599058917765-a780eda07a3e?w=800"
+    },
+    {
+      "id": "esq1-pelotao-tatico",
+      "nome": "Pelotão Tático (5 Minis)",
+      "tipo": "conjunto",
+      "quantidadeMinis": 5,
+      "tamanho": "32mm",
+      "precoBase": 135,
+      "estoque": 4,
+      "descricao": "Conjunto completo com 5 miniaturas de infantaria em poses variadas.",
+      "imagem": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=800"
+    }
+  ]
+}
+

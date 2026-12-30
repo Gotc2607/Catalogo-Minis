@@ -1,0 +1,41 @@
+{
+  "id": "esquadrao-4",
+  "nome": "Esquadrão 4",
+  "descricao": "Batedores silenciosos, arqueiros e atiradores de precisão.",
+  "produtos": [
+    {
+      "id": "esq4-guardiao-floresta",
+      "nome": "Guardião da Floresta",
+      "tipo": "unitaria",
+      "quantidadeMinis": 1,
+      "tamanho": "28mm",
+      "precoBase": 30,
+      "estoque": 14,
+      "descricao": "Batedor ágil com capa camuflada e arco recurvo de longo alcance.",
+      "imagem": "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=800"
+    },
+    {
+      "id": "esq4-atirador-sombrio",
+      "nome": "Atirador Sombrio",
+      "tipo": "unitaria",
+      "quantidadeMinis": 1,
+      "tamanho": "28mm",
+      "precoBase": 30,
+      "estoque": 8,
+      "descricao": "Especialista em emboscadas com rifle longo e base rochosa.",
+      "imagem": "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800"
+    },
+    {
+      "id": "esq4-patrulha-batedores",
+      "nome": "Patrulha de Batedores (3 Minis)",
+      "tipo": "conjunto",
+      "quantidadeMinis": 3,
+      "tamanho": "28mm",
+      "precoBase": 85,
+      "estoque": 6,
+      "descricao": "Conjunto com 3 batedores em posições táticas de reconhecimento.",
+      "imagem": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800"
+    }
+  ]
+}
+

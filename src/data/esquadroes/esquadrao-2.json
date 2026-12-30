@@ -1,0 +1,41 @@
+{
+  "id": "esquadrao-2",
+  "nome": "Esquadrão 2",
+  "descricao": "Guerreiros pesados e especialistas em combate corpo a corpo.",
+  "produtos": [
+    {
+      "id": "esq2-chefe-guerra",
+      "nome": "Chefe de Guerra Brutal",
+      "tipo": "unitaria",
+      "quantidadeMinis": 1,
+      "tamanho": "40mm",
+      "precoBase": 30,
+      "estoque": 9,
+      "descricao": "Miniatura unitária robusta com machado pesado e armadura reforçada.",
+      "imagem": "https://images.unsplash.com/photo-1563089145-599997674d42?w=800"
+    },
+    {
+      "id": "esq2-berserker-ferro",
+      "nome": "Berserker de Ferro",
+      "tipo": "unitaria",
+      "quantidadeMinis": 1,
+      "tamanho": "32mm",
+      "precoBase": 30,
+      "estoque": 15,
+      "descricao": "Combatente de linha de frente pronto para pintura ou customização.",
+      "imagem": "https://images.unsplash.com/photo-1534423861386-85a16f5d13fd?w=800"
+    },
+    {
+      "id": "esq2-bando-invasores",
+      "nome": "Bando de Invasores (4 Minis)",
+      "tipo": "conjunto",
+      "quantidadeMinis": 4,
+      "tamanho": "32mm",
+      "precoBase": 110,
+      "estoque": 5,
+      "descricao": "Conjunto com 4 miniaturas de invasores equipados com armas pesadas.",
+      "imagem": "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=800"
+    }
+  ]
+}
+
